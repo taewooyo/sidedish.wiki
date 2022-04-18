@@ -1,1 +1,4 @@
+
+- [Git 사용법](https://github.com/bn-tw2020/sidedish/wiki/Git-%EC%82%AC%EC%9A%A9%EB%B2%95)
+
 - [스토리보드](https://docs.google.com/spreadsheets/d/1I4xCi_OqEuvupa5o6ccrJWxU9IZsmLy_LtH5i4Jo1Kw/edit#gid=0)
