@@ -43,19 +43,15 @@ Branch의 Naming Rule은 1.2.1을 따른다. Branch는 가능한 한 작업단�
 ```
 ## Description
 
-> TODO ADD Api 개발
+- Google Login API 구현
 
-## Progress
-
-- todo 객체 유효성 판단...
-- ...
 ```
 
 # 1.4. Commit
 
 ## 1.4.1. Commit Rule
 
-`<Prefix>: <Description>-<Issue_Number>`
+`<Prefix>: <Description>`
 
 - fix : 버그, 오류 해결
 - feat : 새로운 기능 구현
@@ -68,8 +64,8 @@ Branch의 Naming Rule은 1.2.1을 따른다. Branch는 가능한 한 작업단�
 ## 1.4.2. Commit Example
 
 ```
-feat: room DB 기반 작업 추가-#7
-docs: 리드미 파일에 개발자 추가-#24
+feat: room DB 기반 작업 추가
+docs: 리드미 파일에 개발자 추가
 ```
 
 # 1.5. Pull Request
@@ -78,13 +74,12 @@ Pull Request는 아래 양식으로 요청을 보낸다.
 
 ```
 ## Issue
+
 - close #ISSUE_NUMBER
 
-## Overview (Required)
-- 
+## Overview
 
-## Links
--
+- 
 
 ## Screenshot
 
