@@ -11,11 +11,11 @@
 
 ## 📔 Daily Scrum
 
-[2022-04-18]()  
-[2022-04-19]()  
-[2022-04-20]()  
-[2022-04-21]()  
-[2022-04-22]()  
+[2022-04-18](https://github.com/bn-tw2020/sidedish/wiki/2022-04-18)  
+[2022-04-19](https://github.com/bn-tw2020/sidedish/wiki/2022-04-19)  
+[2022-04-20](https://github.com/bn-tw2020/sidedish/wiki/2022-04-20)  
+[2022-04-21](https://github.com/bn-tw2020/sidedish/wiki/2022-04-21)  
+[2022-04-22](https://github.com/bn-tw2020/sidedish/wiki/2022-04-22)  
 [2022-04-25]()  
 [2022-04-26]()  
 [2022-04-27]()  
