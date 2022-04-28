@@ -21,3 +21,7 @@
 [2022-04-27](https://github.com/bn-tw2020/sidedish/wiki/2022-04-27)  
 [2022-04-28](https://github.com/bn-tw2020/sidedish/wiki/2022-04-28)  
 [2022-04-29](https://github.com/bn-tw2020/sidedish/wiki/2022-04-29)  
+
+## 프로젝트 키워드
+
+[project keyword](https://github.com/bn-tw2020/sidedish/wiki/keyword)
