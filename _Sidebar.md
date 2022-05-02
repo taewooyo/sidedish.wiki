@@ -1,6 +1,6 @@
 ## 🏠  Home
 
-[Team](https://github.com/bn-tw2020/sidedish/wiki/%08Home)  
+[Team]()  
 
 
 ## 💡  Ground Rule
